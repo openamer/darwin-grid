@@ -1,1375 +1,43 @@
 {
- "exported": "2026-11-30T11:23:16.108775+00:00",
+ "exported": "2026-11-30T17:13:01.863620+00:00",
  "population": {
-  "s": {
-   "wins": 1,
-   "losses": 4
-  },
-  "auto-env-checker": {
-   "wins": 15,
-   "losses": 88
-  },
-  "darwin-harvested-training-online-buffer-jsonl": {
-   "wins": 15,
-   "losses": 11
-  },
-  "darwin-harvested-pfade": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-rollback-log-json": {
-   "wins": 11,
-   "losses": 12
-  },
-  "darwin-harvested-darwin-population-json": {
-   "wins": 18,
-   "losses": 9
-  },
-  "darwin-harvested-laptop-update-in-progress": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-default-cron": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-nposting-to-openamer-18": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-mcp-bridge-init-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-openamer-repo-repo": {
-   "wins": 18,
-   "losses": 8
-  },
-  "darwin-harvested-darwin-lineage-json": {
-   "wins": 9,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-body18-md": {
-   "wins": 4,
-   "losses": 4
-  },
-  "darwin-harvested-tmp-regex-probe-py": {
-   "wins": 20,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-body-md": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-python-exe-no-such-file-or-directory": {
-   "wins": 13,
-   "losses": 14
-  },
-  "darwin-harvested-memory-darwin-status-latest-json": {
-   "wins": 9,
-   "losses": 10
-  },
-  "darwin-harvested-nall-done-nbinary-file-standard-inpu": {
-   "wins": 16,
-   "losses": 10
-  },
-  "darwin-harvested-home-where-scripts-training-does-not": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-temp-fl-probe": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-r-n1-failed": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-skillsafety-json": {
-   "wins": 15,
-   "losses": 11
-  },
-  "darwin-harvested-darwin-quarantine": {
-   "wins": 13,
-   "losses": 11
-  },
-  "darwin-harvested-scripts-cron-mesh-daemon-py": {
-   "wins": 13,
-   "losses": 13
-  },
-  "darwin-harvested-package-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "self-rewriter": {
-   "wins": 7,
-   "losses": 72
-  },
-  "darwin-session-recall": {
-   "wins": 2,
-   "losses": 0
-  },
-  "darwin-evidence-hygiene": {
-   "wins": 0,
-   "losses": 2
-  },
-  "darwin-harvested-c-users-damir-go-zip": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-c-users-damir-appdata-local-openamer-lap": {
-   "wins": 38,
-   "losses": 28
-  },
-  "darwin-harvested-n-usr-bin-bash-line-3-c-users-damir-boun": {
-   "wins": 21,
-   "losses": 22
-  },
-  "darwin-harvested-users-damir-appdata-local-openamer-lapto": {
-   "wins": 2,
-   "losses": 3
-  },
-  "alpha": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-c-users-damir-openamer-repo-3": {
-   "wins": 34,
-   "losses": 33
-  },
-  "darwin-harvested-because-openamer-bootstrap-is-a-n51-": {
-   "wins": 9,
-   "losses": 10
-  },
-  "darwin-harvested-openamer-agent-a": {
-   "wins": 8,
-   "losses": 9
-  },
-  "darwin-gap-weak-population": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-cron-guard": {
-   "wins": 2061,
-   "losses": 150
-  },
-  "darwin-harvested-n-permission-8-permission-denied-n-f": {
-   "wins": 41,
-   "losses": 25
-  },
-  "darwin-harvested-damir-bounds-height-no-suc": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-damir-bounds-x-no-such-fil": {
-   "wins": 12,
-   "losses": 13
-  },
-  "darwin-harvested-c-users-damir-openamer-repo-openamer-cli": {
-   "wins": 3,
-   "losses": 3
-  },
-  "train-from-usage": {
-   "wins": 0,
-   "losses": 4
-  },
-  "darwin-harvested-agents-skills": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-deepseek-harness-agents-skills": {
-   "wins": 38,
-   "losses": 26
-  },
-  "darwin-harvested-because-openamer-bootstrap-is-a-n51-top": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-c-users-damir-openamer-repo-desktop-plug": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-c-users-damir-openamer-repo-cron-autotes": {
-   "wins": 1,
-   "losses": 3
-  },
-  "discord-server-management": {
-   "wins": 0,
-   "losses": 8
-  },
-  "darwin-harvested-cron-jobs-json": {
-   "wins": 34,
-   "losses": 32
-  },
-  "darwin-harvested-damir-bounds-width-no-such": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-damir-bounds-y-no-such-fil": {
-   "wins": 40,
-   "losses": 25
-  },
-  "darwin-harvested-go-zip": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-docs": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-n-double-script-path-8-doppelter-script": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-mcp-bridge-ini": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-n-permission-8-permission-denied-n-file": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-openamer-agen": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-openamer-agent-o": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-openamer-cli-main-py": {
-   "wins": 40,
-   "losses": 25
-  },
-  "darwin-harvested-openamer-browser": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-openamer-repo-3": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-openamer-laptop": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-package-lock-json": {
-   "wins": 33,
-   "losses": 32
-  },
-  "darwin-harvested-openamer-repo-cron-autotest-wrapper-": {
-   "wins": 4,
-   "losses": 3
-  },
-  "darwin-harvested-profiles-default": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-predictive-heal": {
-   "wins": 3,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-p": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-scripts-github-engage-py": {
-   "wins": 7,
-   "losses": 7
-  },
-  "darwin-harvested-scripts-session-manager-py": {
-   "wins": 4,
-   "losses": 4
-  },
-  "darwin-harvested-scripts-security": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-skills-autonomou": {
-   "wins": 37,
-   "losses": 26
-  },
-  "darwin-harvested-tmp-sinfonia-live-mid": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-run-autotester-py": {
-   "wins": 9,
-   "losses": 3
-  },
-  "darwin-harvested-valueerror-for-run-lint": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-work-config-yaml": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-thinking-rules-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-cron-mes": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-training-f": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-darwin-engine-py": {
-   "wins": 24,
-   "losses": 25
-  },
   "darwin-harvested-training-internet-learn-log-jsonl": {
-   "wins": 1983,
-   "losses": 21
-  },
-  "darwin-harvested-damir-commandline-no-such": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-agent-o": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-agent-a": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-cli-main-py": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-because-bootstrap-is-a-n51-top-level": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-laptop-browser": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-laptop-agen": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-laptop-predictive-heal": {
-   "wins": 30,
-   "losses": 25
-  },
-  "darwin-harvested-laptop-docs": {
    "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-repo-cron-autotest-wrapper-py": {
-   "wins": 32,
-   "losses": 22
-  },
-  "darwin-harvested-repo-3": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-training": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-discord": {
-   "wins": 26,
-   "losses": 22
-  },
-  "darwin-harvested-scripts-tr": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-agent-v": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-werfen-f-r-win32security-pywin32-typ": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-laptop-ope": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-fix-install-the-missing-pytest-deps-": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-im-subprocess-der-cron-wrapper-test-": {
-   "wins": 8,
-   "losses": 9
-  },
-  "darwin-harvested-bin-uv-exe-ven": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-script-feld-enth-lt-den-nackten-date": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-permissionerror-before-bash-starts": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-training-model-config-py": {
-   "wins": 15,
-   "losses": 16
-  },
-  "darwin-harvested-scripts-cron-tokenharbor-watchdog-py": {
-   "wins": 3,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-gpu-worker-watchdog-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-training-auto-skills-json": {
-   "wins": 22,
-   "losses": 12
-  },
-  "darwin-harvested-darwin": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-rollback": {
-   "wins": 19,
-   "losses": 13
-  },
-  "darwin-harvested-darwin-populatio": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-numpy-in-tests-test-vector-memory-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-z-b-torch-import-optional-machen-try": {
-   "wins": 19,
-   "losses": 13
-  },
-  "darwin-harvested-tmp-check-online-l": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-n3-pid-restart-pr-ft-ob-ein-prozess-": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-14-verify-the-deps-import-under-the-": {
-   "wins": 16,
-   "losses": 12
-  },
-  "darwin-harvested-laptop-predictive-health": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-browser-sessions-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-autonomous-loop-json": {
-   "wins": 14,
-   "losses": 13
-  },
-  "darwin-harvested-a2a-brainlog-disabled-no-such-file-o": {
-   "wins": 16,
-   "losses": 12
-  },
-  "darwin-harvested-cli-auto-tester-py": {
-   "wins": 14,
-   "losses": 13
-  },
-  "darwin-harvested-agent-update-incomplete": {
-   "wins": 14,
-   "losses": 14
-  },
-  "darwin-harvested-scripts-security-cve-scan-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-scripts-python-exe": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-temp-kfvpj1fw-0-cs-23-der-typ-oder-n": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-scripts-self-reflection-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-training-self-improve-py": {
-   "wins": 16,
-   "losses": 12
-  },
-  "darwin-harvested-training-learn-rotation": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-venv2-seed": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-usersdamiropenamer-reposcriptsgithub": {
-   "wins": 14,
-   "losses": 12
-  },
-  "darwin-harvested-training-internet-learner-py": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-scripts-autonomous-loop-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "upstream-porting-workflow": {
-   "wins": 1,
-   "losses": 0
-  },
-  "darwin-harvested-darwin-trials": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-git-index-lock": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-training-si-rotation": {
-   "wins": 11,
-   "losses": 12
-  },
-  "darwin-harvested-gateway-test-memory-monitor-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-openamer-repo-no-such-file-or-direct": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-trials-self-rewriter-6h-json": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-trials-fb6973a70e35-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-tmp-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-r-n-10x-pass-fds": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-darwin-swarm-tasks-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-repo-tmp-body18-md": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-scripts-python": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-bin-bash-line-3-command-not-found": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-om-base-no-such-file-or-director": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-darwin-trial-state-json": {
-   "wins": 14,
-   "losses": 12
-  },
-  "darwin-harvested-trial-state-json": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-gate-queue-json": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-darwin-promoted": {
-   "wins": 13,
-   "losses": 11
-  },
-  "darwin-harvested-r-n-file": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-oa-home": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-gridverify-desktop-json": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-was-created-by-the-uv-installer-seed": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-memory-darwin-fitness-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-repo-nworked-fine-an-msys-path-quirk": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-training-knowledge-to-action-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-kanban-db-py-l725-n-except-block-wit": {
-   "wins": 17,
-   "losses": 8
-  },
-  "darwin-harvested-guardrails-py-l31-n-function": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-eol-probe-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-vtmp-txt-ok": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-reports-darwin-trial-state-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-reports-darwin-promoted": {
-   "wins": 10,
-   "losses": 11
-  },
-  "darwin-harvested-tmp-mtime-audit-py": {
-   "wins": 14,
-   "losses": 9
-  },
-  "darwin-harvested-tmp-cleanup-now-py": {
-   "wins": 8,
-   "losses": 9
-  },
-  "darwin-harvested-tmp-verify-comment-5749873455-py": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-temp-oa-wt-main": {
-   "wins": 16,
-   "losses": 8
-  },
-  "darwin-harvested-cli-kanban-db-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-rm-py": {
-   "wins": 15,
-   "losses": 8
-  },
-  "darwin-harvested-tmp-cleanup2-py": {
-   "wins": 15,
-   "losses": 8
-  },
-  "darwin-harvested-tmp-rm-learner-cron-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-op-stats-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-tmp-learn-rate-table-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-run-tests-sh": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-darwin-tuning-json": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-training-tmp-py": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-scripts-does-not-exist-xyz-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-darwin-arena-json": {
-   "wins": 13,
-   "losses": 10
-  },
-  "darwin-harvested-pfad-wiederholen": {
-   "wins": 13,
-   "losses": 9
-  },
-  "darwin-harvested-oder-einfache-quotes-mit-escaping-nu": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-training-scripts-hygiene-scripts": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-repo-tmp-run-cron-entry-py": {
-   "wins": 9,
-   "losses": 10
-  },
-  "darwin-harvested-n-bash-ngit-worktree-add-f": {
-   "wins": 15,
-   "losses": 8
-  },
-  "darwin-harvested-tmp-autotest-cron-run-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-meta-prev-json": {
-   "wins": 15,
-   "losses": 9
-  },
-  "darwin-harvested-darwin-predation-log-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-group-state-engine-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-group-scaling-lab-py": {
-   "wins": 15,
-   "losses": 8
-  },
-  "darwin-harvested-training-tool-server-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-test-internet-learner-gate-p": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-hook-update-md": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-logs-skill-validator-latest-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-body-swarm-md": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-cpython-3-11-windows-x86-64-none-pyt": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-training-kta-group-state-eval-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-reflect-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-training-buffer-junk-jsonl": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-the-phantom": {
-   "wins": 11,
-   "losses": 11
-  },
-  "darwin-harvested-scripts-run-research-tests-sh": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-read-issue18-py": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-jobs-json": {
-   "wins": 13,
-   "losses": 9
-  },
-  "darwin-harvested-tmp-i28-json": {
-   "wins": 14,
-   "losses": 8
-  },
-  "darwin-harvested-gridcheck-desktop-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-buf-check-py": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-darwin-skill-hits-cache-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-consulting-html-http-200-bytes": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-api-skills-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-cycle-census-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-r-nname-com": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-meta-new-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-head-gate-py": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-tmp-tracked-txt": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-tmp-pr-body-md": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-pyproject-toml": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-reports-darwin-fitness-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-tr-before-e2e-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-memory-darwin": {
-   "wins": 16,
-   "losses": 6
-  },
-  "darwin-harvested-darwin-swarm-json": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-swarm-intelligence-py": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-pr47-body-json": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-tmp-kta-probe-py": {
-   "wins": 12,
-   "losses": 10
-  },
-  "darwin-harvested-vaultfinal-skills": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-self-learning-py": {
-   "wins": 7,
-   "losses": 8
-  },
-  "darwin-harvested-darwin-harvested-blueprints-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-test-self-learning-label-lea": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-oa-sb-wt": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-vaultfinal-models": {
-   "wins": 2,
-   "losses": 3
-  },
-  "rsi-phase2-learned-proposals": {
-   "wins": 2,
    "losses": 0
   },
   "autonomous-learning-architecture": {
-   "wins": 1964,
-   "losses": 306
+   "wins": 15,
+   "losses": 0
   },
-  "darwin-harvested-relative-to-the-ncurrent-drive": {
-   "wins": 10,
-   "losses": 5
+  "longterm-memory": {
+   "wins": 13,
+   "losses": 0
   },
-  "darwin-harvested-mainwt": {
+  "asi-core": {
+   "wins": 13,
+   "losses": 0
+  },
+  "darwin-harvested-temp-oa-wt-main": {
    "wins": 1,
-   "losses": 3
+   "losses": 0
   },
-  "darwin-harvested-tmp-nist-f-r-den-windows-interpreter": {
-   "wins": 6,
-   "losses": 7
+  "darwin-harvested-scripts-cron-mesh-daemon-py": {
+   "wins": 0,
+   "losses": 1
   },
-  "darwin-harvested-browser-scripts": {
+  "darwin-harvested-tmp-regex-probe-py": {
    "wins": 1,
-   "losses": 3
+   "losses": 0
   },
-  "darwin-harvested-import-fehler-n-16-attributeerror": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-git-merge-head": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-r-n3-failed": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-openamer-cli": {
-   "wins": 11,
-   "losses": 4
-  },
-  "darwin-harvested-darwin-introspection-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-agent-conversation-compression-manua": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-reports-darwin-history-jsonl": {
-   "wins": 9,
-   "losses": 6
-  },
-  "darwin-harvested-reports-darwin-genome-json": {
-   "wins": 9,
-   "losses": 6
-  },
-  "darwin-harvested-reports-darwin-quarantine-json": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-heartbeat-py-line-9-nasi-heartbeat-z": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-body-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-25284-cmdline-no-such-file-or-direct": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-metacog-prev-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-il-orig-py": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-tmp-or-models-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-om-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-tmp-run-cron-entry-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-pub-do-not-git-worktree-prune-bl": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-tools-code-kernel-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-sync-audit-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-training-buffer-store-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tools-code-kernel-tool-py": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-ty-tmp-json": {
-   "wins": 11,
-   "losses": 4
-  },
-  "darwin-harvested-training-lora-out-gpu": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-workflows-publish-vscode-yml": {
-   "wins": 10,
-   "losses": 5
-  },
-  "darwin-harvested-scripts-python-exe-for-the-websocket": {
-   "wins": 11,
-   "losses": 4
-  },
-  "darwin-harvested-research-group-state": {
-   "wins": 11,
-   "losses": 4
-  },
-  "darwin-harvested-sessions-json": {
-   "wins": 9,
-   "losses": 4
-  },
-  "darwin-harvested-damir": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-head-or-n-the-venv-python": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-bin-python-no-such-file-or-directory": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-autotest-cron-run-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-api-skills-index-json-bytes": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-cli-plugins-cmd-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-bash-line-3-17c7437a-command-not-fou": {
-   "wins": 5,
-   "losses": 6
+  "darwin-harvested-the-phantom": {
+   "wins": 0,
+   "losses": 1
   },
   "darwin-harvested-git-cherry-pick-head": {
-   "wins": 7,
-   "losses": 6
-  },
-  "darwin-harvested-darwin-state-json": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-memory-asi-heartbeat-json": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-bin-python": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-n-head-n-meta-http-equiv": {
-   "wins": 6,
-   "losses": 7
-  },
-  "darwin-harvested-n-body-bytes-nhead-cannot-open": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-nposting-to-openamer-136": {
-   "wins": 10,
-   "losses": 3
-  },
-  "darwin-harvested-n-titel-n-title-live-evolution": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-r-n-exit-0": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-openamer-agent": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-reports-darwin-population-json": {
-   "wins": 10,
-   "losses": 3
-  },
-  "darwin-harvested-r-nresult-all-tests-passed": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-build-skills-index-py": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-reports-darwin-tuning-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-art2-html-no-such-file-or-direct": {
-   "wins": 10,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-ship-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-windows-win-ini": {
-   "wins": 10,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-mesh-art-html-no-such-file-or-di": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-gguf-info-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-r-n-740-zeilen": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-benchmark-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-memory-world-model-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-tmp-or-key-txt": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-r-n-1-failed": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-n-behind-head-origin-main-fatal-cann": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-agent-batch-runner-py": {
-   "wins": 5,
-   "losses": 6
-  },
-  "darwin-harvested-laptop-config-yaml": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-count-tools-tmp-py": {
-   "wins": 4,
-   "losses": 5
-  },
-  "darwin-harvested-pytest-live-guard-py": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-n-origin-main-fatal-cannot-change-to": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-o2-no-such-file-or-directory-npresen": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-laptop-tmp-tree-ps1": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-n-n-command-timed-out-after-180s": {
-   "wins": 8,
-   "losses": 3
-  },
-  "darwin-harvested-disk-cleanup-tracked-json": {
-   "wins": 7,
-   "losses": 4
-  },
-  "darwin-harvested-r-n2-failed": {
-   "wins": 8,
-   "losses": 3
-  },
-  "darwin-harvested-pending-sessions-owned-sid-json": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-cron-tt-bounty-watch-py": {
-   "wins": 7,
-   "losses": 4
-  },
-  "darwin-harvested-reports-trend-scout-latest-md": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-target-images": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-scripts": {
-   "wins": 7,
-   "losses": 4
-  },
-  "darwin-harvested-wt-darwin-fix": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-count-tools-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-n-nfor-small-subcommands-1-4-simple-": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-update-incomplete-lock": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-conftest-py": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-scripts-tool-server-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-gateway-delivery-ledger-py": {
-   "wins": 3,
-   "losses": 4
-  },
-  "darwin-harvested-wt-sim115-scripts": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-wt-maincheck": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-tmp-verify-chain-py": {
-   "wins": 4,
-   "losses": 2
-  },
-  "darwin-harvested-tmp-bounty-scan": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-llama-cpp-npu": {
-   "wins": 2,
-   "losses": 3
-  },
-  "darwin-harvested-kanban-db": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-mlir-candidate-submission-py": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-mlir-verify-conformance-py": {
-   "wins": 1,
-   "losses": 3
-  },
-  "darwin-harvested-baselines-factory-mcp-cbccf31c-md": {
-   "wins": 0,
-   "losses": 3
-  },
-  "darwin-harvested-laptop-mini-2b": {
-   "wins": 2,
-   "losses": 1
-  },
-  "darwin-harvested-home-verification-evidence-db-failed": {
-   "wins": 2,
-   "losses": 1
-  },
-  "darwin-harvested-verify-fastapi-demo-fastapi-no-such-": {
-   "wins": 2,
-   "losses": 1
-  },
-  "darwin-harvested-scaffold-verify-demo-cli-no-such-fil": {
-   "wins": 2,
-   "losses": 1
-  },
-  "darwin-harvested-wt-autonomous-scaffold": {
-   "wins": 1,
-   "losses": 2
-  },
-  "darwin-harvested-scripts-autonomous-dev-tick-py": {
-   "wins": 1,
-   "losses": 2
-  },
-  "darwin-harvested-n-n-a-test-that-writes-into-the-chec": {
-   "wins": 0,
-   "losses": 2
-  },
-  "darwin-harvested-wt-i18n-retry": {
    "wins": 1,
    "losses": 0
   },
-  "darwin-harvested-n-reports-trend-scout-20261117-19-md": {
-   "wins": 0,
-   "losses": 1
-  },
-  "darwin-harvested-t-c71f59a6-nfatal-cannot-change-to": {
-   "wins": 1,
-   "losses": 0
-  },
-  "darwin-harvested-demo-cli-no-such-file-or-directory-n": {
-   "wins": 0,
-   "losses": 1
-  },
-  "single-file-game-extension": {
-   "wins": 0,
-   "losses": 33
-  },
-  "darwin-harvested-scripts-cron-i18n-converge-py": {
-   "wins": 1,
-   "losses": 0
-  },
-  "darwin-harvested-npu-server-bg-log": {
-   "wins": 0,
-   "losses": 1
-  },
-  "darwin-harvested-scripts-cron-repo-autocommit-py": {
-   "wins": 0,
-   "losses": 1
-  },
-  "darwin-harvested-openamer-repo": {
-   "wins": 0,
-   "losses": 1
-  },
-  "darwin-harvested-tmp-np-zig-h": {
-   "wins": 1,
-   "losses": 0
-  },
-  "darwin-harvested-temp-verify-embed-py": {
+  "darwin-harvested-tmp-meta-prev-json": {
    "wins": 0,
    "losses": 1
   }
@@ -285629,6 +284297,2300 @@
     "kind": "predation",
     "when": "2026-11-30T11:21:55.727363+00:00",
     "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:25:37.911000+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:25:37.911000+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:25:37.911000+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:31:01.730395+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:31:01.730395+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:31:01.730395+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T11:30:16.566680+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T11:35:54.670044+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-harvested-a2a-brain-jsonl",
+    "kind": "speciation",
+    "when": "2026-11-30T11:40:21.941950+00:00"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T11:45:21.860887+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T11:40:21.941950+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:23.839756+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:23.839756+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:23.839756+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:00:23.839756+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:00:23.839756+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:00:45.077619+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:10:55.972121+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:27.528055+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:15:50.314039+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:30:53.308267+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:31:10.032376+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:45:54.510319+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:11.973981+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:46:43.434505+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T12:47:15.639141+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:00:55.832845+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:01:12.261327+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-harvested-tmp-kb-json",
+    "kind": "speciation",
+    "when": "2026-11-30T13:16:19.310339+00:00"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:16:19.310339+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:21:20.737812+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:22:02.191240+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:31:00.248264+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:35:00.867741+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:45:02.014681+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:50:02.966257+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T13:55:03.366753+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:00:04.256208+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:10:05.446667+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:15:06.009151+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:25:55.566100+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:30:28.783981+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:32:09.489844+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:33:23.738497+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:45:10.248277+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T14:50:14.212912+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:00:14.448433+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:10:16.410005+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:11:28.801394+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:15:16.846417+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:30:18.603165+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:30:18.603165+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:30:18.603165+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "darwin-cron-guard__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "darwin-cron-guard",
+    "child": "guard",
+    "kind": "predation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
+    "child": "learn",
+    "kind": "predation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:31:01.322267+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:46:07.356008+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:46:07.356008+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:46:07.356008+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T15:45:20.546141+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T15:55:21.725556+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:00:21.736395+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:10:22.574502+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:15:22.967263+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:20:34.627575+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:20:34.627575+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:20:34.627575+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:25:24.458333+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:23.854774+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:23.854774+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:30:23.854774+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:30:11.445250+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:31:49.629721+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:36:09.875962+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:45:25.091356+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T16:55:23.918774+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-11-30T17:00:42.987178+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:06:25.917505+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:06:25.917505+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "auto-env-checker",
+    "child": "auto-env-checker__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-11-30T17:06:25.917505+00:00",
+    "op": "tighten_trigger"
    }
   ]
  },
@@ -285647,7 +286609,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 2030
+   "losses": 2088
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -285663,7 +286625,7 @@
    "status": "candidate",
    "born": "2026-10-22T06:13:08.573789+00:00",
    "wins": 0,
-   "losses": 1359
+   "losses": 1417
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -285679,7 +286641,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 534
+   "losses": 592
   },
   {
    "child": "asi-capability-summary+asi-identity",
@@ -285695,7 +286657,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 3867
+   "losses": 3925
   },
   {
    "parent": "asi-capability-summary",
@@ -285711,7 +286673,7 @@
    "status": "candidate",
    "born": "2026-11-15T12:36:15.234191+00:00",
    "wins": 0,
-   "losses": 195
+   "losses": 253
   },
   {
    "parent": "asi-capability-summary",
@@ -285727,7 +286689,7 @@
    "status": "candidate",
    "born": "2026-10-22T12:06:17.774725+00:00",
    "wins": 0,
-   "losses": 1333
+   "losses": 1391
   },
   {
    "child": "asi-identity+auto-env-checker",
@@ -285743,7 +286705,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4194
+   "losses": 4252
   },
   {
    "child": "auto-env-checker+autonomous-learning-architecture",
@@ -285759,7 +286721,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4206
+   "losses": 4264
   },
   {
    "child": "auto-env-checker+cdp-social-posting",
@@ -285775,7 +286737,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 5899
+   "losses": 5956
   },
   {
    "child": "auto-env-checker__mutadd_pitfall",
@@ -285812,9 +286774,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-10-16T11:06:20.813759+00:00",
+   "born": "2026-11-30T15:55:21.725556+00:00",
    "wins": 0,
-   "losses": 1666
+   "losses": 13
   },
   {
    "parent": "auto-env-checker",
@@ -285828,9 +286790,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-10-16T13:46:36.931934+00:00",
+   "born": "2026-11-30T17:06:25.917505+00:00",
    "wins": 0,
-   "losses": 1656
+   "losses": 1
   },
   {
    "parent": "autonomous-learning-architecture",
@@ -285844,9 +286806,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-11-30T11:21:55.727363+00:00",
+   "born": "2026-11-30T15:31:01.322267+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 17
   },
   {
    "parent": "autonomous-learning-architecture",
@@ -285862,7 +286824,7 @@
    "status": "candidate",
    "born": "2026-11-29T21:00:44.607334+00:00",
    "wins": 0,
-   "losses": 52
+   "losses": 109
   },
   {
    "child": "cdp-social-posting__mutbroaden_trigger",
@@ -285871,7 +286833,7 @@
    "born": "2026-10-10T02:15:45.168786+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2146,
+   "losses": 2203,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -285883,7 +286845,7 @@
    "born": "2026-10-10T15:01:18.351229+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2018,
+   "losses": 2075,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -285900,9 +286862,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-11-30T11:21:55.727363+00:00",
+   "born": "2026-11-30T15:31:01.322267+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 17
   },
   {
    "parent": "darwin-cron-guard",
@@ -285918,7 +286880,7 @@
    "status": "candidate",
    "born": "2026-10-22T08:50:51.672803+00:00",
    "wins": 0,
-   "losses": 1338
+   "losses": 1395
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -285934,7 +286896,7 @@
    "status": "candidate",
    "born": "2026-11-29T21:00:44.607334+00:00",
    "wins": 0,
-   "losses": 51
+   "losses": 108
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -285950,7 +286912,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 528
+   "losses": 585
   },
   {
    "child": "discord-server-management__mutadd_verification_step",
@@ -285959,7 +286921,7 @@
    "born": "2026-08-30T19:33:01.759032+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6182
+   "losses": 6239
   },
   {
    "child": "discord-server-management__mutbroaden_trigger",
@@ -285968,7 +286930,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6234
+   "losses": 6291
   },
   {
    "child": "discord-server-management__muttighten_trigger",
@@ -285977,7 +286939,7 @@
    "born": "2026-09-04T17:45:59.981415+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 5875
+   "losses": 5932
   },
   {
    "child": "github-readme-summary__mutbroaden_trigger",
@@ -285986,7 +286948,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6240
+   "losses": 6297
   },
   {
    "child": "github-readme-summary__muttighten_trigger",
@@ -285995,7 +286957,39 @@
    "born": "2026-09-03T16:15:12.033958+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6074
+   "losses": 6131
+  },
+  {
+   "parent": "longterm-memory",
+   "child": "longterm-memory__mutbroaden_trigger",
+   "op": "broaden_trigger",
+   "applied": true,
+   "parent_probe": 1.0,
+   "variant_probe": 1.0,
+   "delta": 0.0,
+   "parent_verify": 1.0,
+   "variant_verify": 1.0,
+   "verify_delta": 0.0,
+   "status": "candidate",
+   "born": "2026-11-30T17:06:25.917505+00:00",
+   "wins": 0,
+   "losses": 1
+  },
+  {
+   "parent": "longterm-memory",
+   "child": "longterm-memory__muttighten_trigger",
+   "op": "tighten_trigger",
+   "applied": true,
+   "parent_probe": 1.0,
+   "variant_probe": 1.0,
+   "delta": 0.0,
+   "parent_verify": 1.0,
+   "variant_verify": 1.0,
+   "verify_delta": 0.0,
+   "status": "candidate",
+   "born": "2026-11-30T15:55:21.725556+00:00",
+   "wins": 0,
+   "losses": 13
   },
   {
    "parent": "mini-openamer",
@@ -286009,9 +287003,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-11-29T21:00:44.607334+00:00",
+   "born": "2026-11-30T17:06:25.917505+00:00",
    "wins": 0,
-   "losses": 51
+   "losses": 1
   },
   {
    "parent": "mini-openamer",
@@ -286025,9 +287019,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-11-30T11:21:55.727363+00:00",
+   "born": "2026-11-30T15:31:01.322267+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 17
   },
   {
    "child": "openamer-plugin-development__muttighten_trigger",
@@ -286036,7 +287030,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6237
+   "losses": 6294
   },
   {
    "child": "plugin-api__mutbroaden_trigger",
@@ -286045,7 +287039,7 @@
    "born": "2026-09-13T14:30:28.128905+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 4434
+   "losses": 4491
   },
   {
    "child": "plugin-api__muttighten_trigger",
@@ -286054,7 +287048,7 @@
    "born": "2026-09-24T13:15:17.780370+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3048,
+   "losses": 3105,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -286086,7 +287080,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6216
+   "losses": 6273
   },
   {
    "child": "train-from-usage__mutadd_verification_step",
@@ -286095,7 +287089,7 @@
    "born": "2026-08-30T17:38:36.748033+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6184
+   "losses": 6241
   },
   {
    "child": "train-from-usage__mutbroaden_trigger",
@@ -286104,7 +287098,7 @@
    "born": "2026-09-24T15:07:26.922202+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3028,
+   "losses": 3084,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -286116,7 +287110,7 @@
    "born": "2026-10-04T23:30:30.617814+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2593,
+   "losses": 2648,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -286128,7 +287122,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6215
+   "losses": 6270
   },
   {
    "child": "vscode-extension-scaffold__mutbroaden_trigger",
@@ -286137,7 +287131,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6209
+   "losses": 6264
   }
  ],
  "quarantine_log": [
