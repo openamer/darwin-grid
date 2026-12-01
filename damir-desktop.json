@@ -1,20 +1,20 @@
 {
- "exported": "2026-12-01T04:46:46.756334+00:00",
+ "exported": "2026-12-01T19:59:28.600018+00:00",
  "population": {
   "darwin-harvested-training-internet-learn-log-jsonl": {
    "wins": 1,
    "losses": 0
   },
   "autonomous-learning-architecture": {
-   "wins": 128,
+   "wins": 133,
    "losses": 0
   },
   "longterm-memory": {
-   "wins": 127,
+   "wins": 131,
    "losses": 0
   },
   "asi-core": {
-   "wins": 125,
+   "wins": 129,
    "losses": 0
   },
   "darwin-harvested-temp-oa-wt-main": {
@@ -1888,6 +1888,209 @@
     "kind": "mutation",
     "when": "2026-12-01T04:45:36.949112+00:00",
     "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-12-01T04:45:36.949112+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-12-01T04:45:36.556325+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-12-01T04:45:36.556325+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-12-01T04:45:36.556325+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-12-01T04:46:45.836756+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-12-01T05:00:24.828737+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "darwin-harvested-memory-darwin",
+    "kind": "predation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "overlap": 1.0
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-loops",
+    "kind": "predation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core-integration",
+    "kind": "predation",
+    "when": "2026-12-01T05:05:38.236046+00:00",
+    "overlap": 0.67
+   },
+   {
+    "parent": "longterm-memory",
+    "child": "longterm-memory__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T19:59:23.185060+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "autonomous-learning-architecture",
+    "child": "autonomous-learning-architecture__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T19:59:23.185060+00:00",
+    "op": "broaden_trigger"
+   },
+   {
+    "parent": "asi-core",
+    "child": "asi-core__muttighten_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T19:59:23.185060+00:00",
+    "op": "tighten_trigger"
+   },
+   {
+    "parent": "mini-openamer",
+    "child": "mini-openamer__mutbroaden_trigger",
+    "kind": "mutation",
+    "when": "2026-12-01T19:59:23.185060+00:00",
+    "op": "broaden_trigger"
    }
   ]
  },
@@ -1906,7 +2109,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 2211
+   "losses": 2215
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -1922,7 +2125,7 @@
    "status": "candidate",
    "born": "2026-10-22T06:13:08.573789+00:00",
    "wins": 0,
-   "losses": 1539
+   "losses": 1543
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -1938,7 +2141,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 714
+   "losses": 717
   },
   {
    "child": "asi-capability-summary+asi-identity",
@@ -1954,7 +2157,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4047
+   "losses": 4050
   },
   {
    "parent": "asi-capability-summary",
@@ -1970,7 +2173,7 @@
    "status": "candidate",
    "born": "2026-11-15T12:36:15.234191+00:00",
    "wins": 0,
-   "losses": 375
+   "losses": 378
   },
   {
    "parent": "asi-capability-summary",
@@ -1986,7 +2189,7 @@
    "status": "candidate",
    "born": "2026-10-22T12:06:17.774725+00:00",
    "wins": 0,
-   "losses": 1513
+   "losses": 1516
   },
   {
    "parent": "asi-core",
@@ -2002,7 +2205,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:35:49.862763+00:00",
    "wins": 0,
-   "losses": 30
+   "losses": 33
   },
   {
    "parent": "asi-core",
@@ -2016,9 +2219,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-01T04:45:36.949112+00:00",
+   "born": "2026-12-01T19:59:23.185060+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 0
   },
   {
    "child": "asi-identity+auto-env-checker",
@@ -2034,7 +2237,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4374
+   "losses": 4377
   },
   {
    "child": "auto-env-checker+autonomous-learning-architecture",
@@ -2050,7 +2253,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4386
+   "losses": 4389
   },
   {
    "child": "auto-env-checker+cdp-social-posting",
@@ -2066,7 +2269,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 6078
+   "losses": 6081
   },
   {
    "child": "auto-env-checker__mutadd_pitfall",
@@ -2105,7 +2308,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:55:21.725556+00:00",
    "wins": 0,
-   "losses": 135
+   "losses": 138
   },
   {
    "parent": "auto-env-checker",
@@ -2121,7 +2324,7 @@
    "status": "candidate",
    "born": "2026-11-30T17:20:02.645730+00:00",
    "wins": 0,
-   "losses": 121
+   "losses": 124
   },
   {
    "parent": "autonomous-learning-architecture",
@@ -2135,9 +2338,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-01T04:45:36.949112+00:00",
+   "born": "2026-12-01T19:59:23.185060+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 0
   },
   {
    "parent": "autonomous-learning-architecture",
@@ -2153,7 +2356,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:00:25.898972+00:00",
    "wins": 0,
-   "losses": 36
+   "losses": 39
   },
   {
    "child": "cdp-social-posting__mutbroaden_trigger",
@@ -2162,7 +2365,7 @@
    "born": "2026-10-10T02:15:45.168786+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2325,
+   "losses": 2328,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -2174,7 +2377,7 @@
    "born": "2026-10-10T15:01:18.351229+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2197,
+   "losses": 2200,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -2193,7 +2396,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:31:01.322267+00:00",
    "wins": 0,
-   "losses": 139
+   "losses": 142
   },
   {
    "parent": "darwin-cron-guard",
@@ -2209,7 +2412,7 @@
    "status": "candidate",
    "born": "2026-10-22T08:50:51.672803+00:00",
    "wins": 0,
-   "losses": 1517
+   "losses": 1520
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -2225,7 +2428,7 @@
    "status": "candidate",
    "born": "2026-11-29T21:00:44.607334+00:00",
    "wins": 0,
-   "losses": 230
+   "losses": 233
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -2241,7 +2444,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 707
+   "losses": 710
   },
   {
    "child": "discord-server-management__mutadd_verification_step",
@@ -2250,7 +2453,7 @@
    "born": "2026-08-30T19:33:01.759032+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6361
+   "losses": 6364
   },
   {
    "child": "discord-server-management__mutbroaden_trigger",
@@ -2259,7 +2462,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6413
+   "losses": 6416
   },
   {
    "child": "discord-server-management__muttighten_trigger",
@@ -2268,7 +2471,7 @@
    "born": "2026-09-04T17:45:59.981415+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6054
+   "losses": 6057
   },
   {
    "child": "github-readme-summary__mutbroaden_trigger",
@@ -2277,7 +2480,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6419
+   "losses": 6422
   },
   {
    "child": "github-readme-summary__muttighten_trigger",
@@ -2286,7 +2489,7 @@
    "born": "2026-09-03T16:15:12.033958+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6253
+   "losses": 6256
   },
   {
    "parent": "longterm-memory",
@@ -2300,9 +2503,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-01T04:45:36.949112+00:00",
+   "born": "2026-12-01T19:59:23.185060+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 0
   },
   {
    "parent": "longterm-memory",
@@ -2318,7 +2521,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:55:21.725556+00:00",
    "wins": 0,
-   "losses": 135
+   "losses": 138
   },
   {
    "parent": "mini-openamer",
@@ -2332,9 +2535,9 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-01T04:45:36.949112+00:00",
+   "born": "2026-12-01T19:59:23.185060+00:00",
    "wins": 0,
-   "losses": 1
+   "losses": 0
   },
   {
    "parent": "mini-openamer",
@@ -2350,7 +2553,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:35:49.862763+00:00",
    "wins": 0,
-   "losses": 30
+   "losses": 33
   },
   {
    "child": "openamer-plugin-development__muttighten_trigger",
@@ -2359,7 +2562,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6416
+   "losses": 6419
   },
   {
    "child": "plugin-api__mutbroaden_trigger",
@@ -2368,7 +2571,7 @@
    "born": "2026-09-13T14:30:28.128905+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 4613
+   "losses": 4616
   },
   {
    "child": "plugin-api__muttighten_trigger",
@@ -2377,7 +2580,7 @@
    "born": "2026-09-24T13:15:17.780370+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3227,
+   "losses": 3230,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -2409,7 +2612,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6395
+   "losses": 6398
   },
   {
    "child": "train-from-usage__mutadd_verification_step",
@@ -2418,7 +2621,7 @@
    "born": "2026-08-30T17:38:36.748033+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6363
+   "losses": 6366
   },
   {
    "child": "train-from-usage__mutbroaden_trigger",
@@ -2427,7 +2630,7 @@
    "born": "2026-09-24T15:07:26.922202+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3206,
+   "losses": 3209,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -2439,7 +2642,7 @@
    "born": "2026-10-04T23:30:30.617814+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2770,
+   "losses": 2773,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -2451,7 +2654,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6392
+   "losses": 6395
   },
   {
    "child": "vscode-extension-scaffold__mutbroaden_trigger",
@@ -2460,7 +2663,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6385
+   "losses": 6388
   }
  ],
  "quarantine_log": [
