@@ -1,20 +1,20 @@
 {
- "exported": "2026-12-05T01:10:22.475114+00:00",
+ "exported": "2026-12-05T16:52:26.488069+00:00",
  "population": {
   "darwin-harvested-training-internet-learn-log-jsonl": {
    "wins": 1,
    "losses": 0
   },
   "autonomous-learning-architecture": {
-   "wins": 667,
+   "wins": 716,
    "losses": 3
   },
   "longterm-memory": {
-   "wins": 657,
+   "wins": 705,
    "losses": 6
   },
   "asi-core": {
-   "wins": 662,
+   "wins": 711,
    "losses": 0
   },
   "darwin-harvested-temp-oa-wt-main": {
@@ -82,7 +82,7 @@
    "losses": 1
   },
   "darwin-harvested-laptop-mini-2b": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-cron-guard": {
@@ -90,52 +90,52 @@
    "losses": 2
   },
   "darwin-harvested-repo-cron-autotest-wrapper-py": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-darwin-rollback": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-tmp-jobs-json": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-c-users-damir-appdata-local-openamer-lap": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-tmp-skillsafety-json": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-darwin-trial-state-json": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-tmp-read-issue18-py": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-laptop-predictive-heal": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-tmp-buf-check-py": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-memory-darwin": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-tmp-pr-body-md": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-pr47-body-json": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-usersdamiropenamer-reposcriptsgithub": {
    "wins": 1,
@@ -143,14 +143,14 @@
   },
   "darwin-harvested-c-users-damir-openamer-repo-3": {
    "wins": 1,
-   "losses": 1
+   "losses": 2
   },
   "darwin-harvested-training-self-improve-py": {
    "wins": 1,
    "losses": 1
   },
   "darwin-harvested-cron-jobs-json": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1
   },
   "darwin-harvested-skills-autonomou": {
@@ -444,2731 +444,180 @@
   "darwin-harvested-c-users-damir-go-zip": {
    "wins": 0,
    "losses": 1
+  },
+  "darwin-harvested-tmp-i18n-en-json": {
+   "wins": 0,
+   "losses": 1
   }
  },
  "lineage": {
   "events": [
    {
     "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T19:30:42.200929+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T19:30:43.569519+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
+    "child": "asi-core-integration",
     "kind": "predation",
-    "when": "2026-12-04T19:30:42.200929+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T19:30:43.569519+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T19:30:42.200929+00:00",
+    "when": "2026-12-05T04:45:50.035437+00:00",
     "overlap": 0.67
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-loops",
     "kind": "predation",
-    "when": "2026-12-04T19:30:43.569519+00:00",
+    "when": "2026-12-05T04:45:54.799095+00:00",
     "overlap": 0.67
    },
    {
     "parent": "asi-core",
     "child": "asi-core-integration",
     "kind": "predation",
-    "when": "2026-12-04T19:30:43.569519+00:00",
+    "when": "2026-12-05T04:45:54.799095+00:00",
     "overlap": 0.67
    },
    {
     "parent": "longterm-memory",
     "child": "longterm-memory__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-architecture__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "asi-core",
     "child": "asi-core__muttighten_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "op": "tighten_trigger"
    },
    {
     "parent": "mini-openamer",
     "child": "mini-openamer__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "longterm-memory",
     "child": "darwin-harvested-memory-darwin",
     "kind": "predation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "overlap": 1.0
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-loops",
     "kind": "predation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "overlap": 0.67
    },
    {
     "parent": "asi-core",
     "child": "asi-core-integration",
     "kind": "predation",
-    "when": "2026-12-04T19:45:47.948004+00:00",
+    "when": "2026-12-05T04:46:49.371541+00:00",
     "overlap": 0.67
    },
    {
     "parent": "longterm-memory",
     "child": "longterm-memory__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-architecture__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "asi-core",
     "child": "asi-core__muttighten_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "op": "tighten_trigger"
    },
    {
     "parent": "mini-openamer",
     "child": "mini-openamer__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "longterm-memory",
     "child": "darwin-harvested-memory-darwin",
     "kind": "predation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "overlap": 1.0
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-loops",
     "kind": "predation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "overlap": 0.67
    },
    {
     "parent": "asi-core",
     "child": "asi-core-integration",
     "kind": "predation",
-    "when": "2026-12-04T19:51:01.687639+00:00",
+    "when": "2026-12-05T05:00:30.547985+00:00",
     "overlap": 0.67
    },
    {
     "parent": "longterm-memory",
     "child": "longterm-memory__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-architecture__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "asi-core",
     "child": "asi-core__muttighten_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "op": "tighten_trigger"
    },
    {
     "parent": "mini-openamer",
     "child": "mini-openamer__mutbroaden_trigger",
     "kind": "mutation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "op": "broaden_trigger"
    },
    {
     "parent": "longterm-memory",
     "child": "darwin-harvested-memory-darwin",
     "kind": "predation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "overlap": 1.0
    },
    {
     "parent": "autonomous-learning-architecture",
     "child": "autonomous-learning-loops",
     "kind": "predation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "overlap": 0.67
    },
    {
     "parent": "asi-core",
     "child": "asi-core-integration",
     "kind": "predation",
-    "when": "2026-12-04T20:00:02.948236+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:00:36.871880+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:02:06.110415+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:10:04.986707+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:15:06.955743+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.046053+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.046053+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.046053+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.046053+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:30:11.046053+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:30:11.914203+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:45:14.420007+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T20:50:15.621089+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:00:17.647557+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:05:29.721828+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:10:19.056410+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:11:35.467389+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:15:19.569546+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:30:22.141788+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:30:22.141788+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:30:22.141788+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:30:24.013423+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:30:24.013423+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:30:22.141788+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:30:22.141788+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:23.889139+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:45:32.185798+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:46:42.983138+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:50:20.142824+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T21:55:00.842768+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:00:01.539060+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:10:02.456999+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:15:02.720157+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:13.345183+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:20:47.379357+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:25:03.667616+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:30:03.831542+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:40:04.587906+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:45:05.529046+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:55:08.873919+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T22:56:09.026618+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:00:08.166926+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:10:08.992007+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:15:09.423991+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:25:10.185536+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:30:10.740605+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:40:12.275696+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:45:13.056051+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:55:14.099439+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-04T23:56:40.603295+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:00:15.028630+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:15:16.260247+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:20:16.629584+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:30:17.799708+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:35:18.685808+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:36:45.777692+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:40:45.543869+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:19.298059+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:45:42.340269+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:50:20.129418+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T00:51:22.041221+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T01:00:21.361328+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "longterm-memory__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-architecture__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core__muttighten_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "op": "tighten_trigger"
-   },
-   {
-    "parent": "mini-openamer",
-    "child": "mini-openamer__mutbroaden_trigger",
-    "kind": "mutation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "op": "broaden_trigger"
-   },
-   {
-    "parent": "longterm-memory",
-    "child": "darwin-harvested-memory-darwin",
-    "kind": "predation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "overlap": 1.0
-   },
-   {
-    "parent": "autonomous-learning-architecture",
-    "child": "autonomous-learning-loops",
-    "kind": "predation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
-    "overlap": 0.67
-   },
-   {
-    "parent": "asi-core",
-    "child": "asi-core-integration",
-    "kind": "predation",
-    "when": "2026-12-05T01:05:22.161038+00:00",
+    "when": "2026-12-05T05:05:31.219270+00:00",
     "overlap": 0.67
    }
   ]
@@ -3188,7 +637,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 2766
+   "losses": 2815
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -3204,7 +653,7 @@
    "status": "candidate",
    "born": "2026-10-22T06:13:08.573789+00:00",
    "wins": 0,
-   "losses": 2094
+   "losses": 2143
   },
   {
    "parent": "a2a-brain-meshlearn-verify",
@@ -3220,7 +669,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 1268
+   "losses": 1317
   },
   {
    "child": "asi-capability-summary+asi-identity",
@@ -3236,7 +685,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4601
+   "losses": 4650
   },
   {
    "parent": "asi-capability-summary",
@@ -3252,7 +701,7 @@
    "status": "candidate",
    "born": "2026-11-15T12:36:15.234191+00:00",
    "wins": 0,
-   "losses": 929
+   "losses": 978
   },
   {
    "parent": "asi-capability-summary",
@@ -3268,7 +717,7 @@
    "status": "candidate",
    "born": "2026-10-22T12:06:17.774725+00:00",
    "wins": 0,
-   "losses": 2067
+   "losses": 2116
   },
   {
    "parent": "asi-core",
@@ -3284,7 +733,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:35:49.862763+00:00",
    "wins": 0,
-   "losses": 584
+   "losses": 633
   },
   {
    "parent": "asi-core",
@@ -3298,7 +747,7 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-05T01:05:22.161038+00:00",
+   "born": "2026-12-05T05:05:31.219270+00:00",
    "wins": 0,
    "losses": 1
   },
@@ -3316,7 +765,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4928
+   "losses": 4977
   },
   {
    "child": "auto-env-checker+autonomous-learning-architecture",
@@ -3332,7 +781,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 4940
+   "losses": 4989
   },
   {
    "child": "auto-env-checker+cdp-social-posting",
@@ -3348,7 +797,7 @@
    ],
    "status": "candidate",
    "wins": 0,
-   "losses": 6632
+   "losses": 6681
   },
   {
    "child": "auto-env-checker__mutadd_pitfall",
@@ -3387,7 +836,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:55:21.725556+00:00",
    "wins": 0,
-   "losses": 689
+   "losses": 738
   },
   {
    "parent": "auto-env-checker",
@@ -3403,7 +852,7 @@
    "status": "candidate",
    "born": "2026-11-30T17:20:02.645730+00:00",
    "wins": 0,
-   "losses": 674
+   "losses": 723
   },
   {
    "parent": "autonomous-learning-architecture",
@@ -3417,7 +866,7 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-05T01:05:22.161038+00:00",
+   "born": "2026-12-05T05:05:31.219270+00:00",
    "wins": 0,
    "losses": 1
   },
@@ -3435,7 +884,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:00:25.898972+00:00",
    "wins": 0,
-   "losses": 589
+   "losses": 638
   },
   {
    "child": "cdp-social-posting__mutbroaden_trigger",
@@ -3444,7 +893,7 @@
    "born": "2026-10-10T02:15:45.168786+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2878,
+   "losses": 2927,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -3456,7 +905,7 @@
    "born": "2026-10-10T15:01:18.351229+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 2750,
+   "losses": 2799,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -3475,7 +924,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:31:01.322267+00:00",
    "wins": 0,
-   "losses": 692
+   "losses": 741
   },
   {
    "parent": "darwin-cron-guard",
@@ -3491,7 +940,7 @@
    "status": "candidate",
    "born": "2026-10-22T08:50:51.672803+00:00",
    "wins": 0,
-   "losses": 2070
+   "losses": 2119
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -3507,7 +956,7 @@
    "status": "candidate",
    "born": "2026-11-29T21:00:44.607334+00:00",
    "wins": 0,
-   "losses": 782
+   "losses": 831
   },
   {
    "parent": "darwin-harvested-training-internet-learn-log-jsonl",
@@ -3523,7 +972,7 @@
    "status": "candidate",
    "born": "2026-11-08T08:40:28.761811+00:00",
    "wins": 0,
-   "losses": 1259
+   "losses": 1308
   },
   {
    "child": "discord-server-management__mutadd_verification_step",
@@ -3532,7 +981,7 @@
    "born": "2026-08-30T19:33:01.759032+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6913
+   "losses": 6962
   },
   {
    "child": "discord-server-management__mutbroaden_trigger",
@@ -3541,7 +990,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6965
+   "losses": 7014
   },
   {
    "child": "discord-server-management__muttighten_trigger",
@@ -3550,7 +999,7 @@
    "born": "2026-09-04T17:45:59.981415+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6606
+   "losses": 6655
   },
   {
    "child": "github-readme-summary__mutbroaden_trigger",
@@ -3559,7 +1008,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6971
+   "losses": 7020
   },
   {
    "child": "github-readme-summary__muttighten_trigger",
@@ -3568,7 +1017,7 @@
    "born": "2026-09-03T16:15:12.033958+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6805
+   "losses": 6854
   },
   {
    "parent": "longterm-memory",
@@ -3582,7 +1031,7 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-05T01:05:22.161038+00:00",
+   "born": "2026-12-05T05:05:31.219270+00:00",
    "wins": 0,
    "losses": 1
   },
@@ -3600,7 +1049,7 @@
    "status": "candidate",
    "born": "2026-11-30T15:55:21.725556+00:00",
    "wins": 0,
-   "losses": 687
+   "losses": 736
   },
   {
    "parent": "mini-openamer",
@@ -3614,7 +1063,7 @@
    "variant_verify": 1.0,
    "verify_delta": 0.0,
    "status": "candidate",
-   "born": "2026-12-05T01:05:22.161038+00:00",
+   "born": "2026-12-05T05:05:31.219270+00:00",
    "wins": 0,
    "losses": 1
   },
@@ -3632,7 +1081,7 @@
    "status": "candidate",
    "born": "2026-12-01T02:35:49.862763+00:00",
    "wins": 0,
-   "losses": 582
+   "losses": 631
   },
   {
    "child": "openamer-plugin-development__muttighten_trigger",
@@ -3641,7 +1090,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6968
+   "losses": 7017
   },
   {
    "child": "plugin-api__mutbroaden_trigger",
@@ -3650,7 +1099,7 @@
    "born": "2026-09-13T14:30:28.128905+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 5165
+   "losses": 5214
   },
   {
    "child": "plugin-api__muttighten_trigger",
@@ -3659,7 +1108,7 @@
    "born": "2026-09-24T13:15:17.780370+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3779,
+   "losses": 3828,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -3691,7 +1140,7 @@
    "born": "2026-08-30T14:44:13.320724+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6947
+   "losses": 6996
   },
   {
    "child": "train-from-usage__mutadd_verification_step",
@@ -3700,7 +1149,7 @@
    "born": "2026-08-30T17:38:36.748033+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6915
+   "losses": 6964
   },
   {
    "child": "train-from-usage__mutbroaden_trigger",
@@ -3709,7 +1158,7 @@
    "born": "2026-09-24T15:07:26.922202+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3757,
+   "losses": 3806,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -3721,7 +1170,7 @@
    "born": "2026-10-04T23:30:30.617814+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 3321,
+   "losses": 3370,
    "parent_probe": 1.0,
    "variant_probe": 1.0,
    "delta": 0.0
@@ -3733,7 +1182,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6943
+   "losses": 6992
   },
   {
    "child": "vscode-extension-scaffold__mutbroaden_trigger",
@@ -3742,7 +1191,7 @@
    "born": "2026-08-30T13:32:13.672239+00:00",
    "status": "candidate",
    "wins": 0,
-   "losses": 6936
+   "losses": 6985
   }
  ],
  "quarantine_log": [
